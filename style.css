@@ -1,0 +1,219 @@
+.contact{background-color: rgb(0, 0, 0);
+height: 7vh;
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+
+}
+.contact a{
+    color:white;
+    font-size: 1.2em;
+}
+.toplogo{color: orange !important;}
+.dropdownmenu button{
+font-family: "Font Awesome 6 Free";
+font-weight:bold;
+border: none;
+background-color: transparent;
+font-size: 2em;
+color: rgb(0, 0, 0);
+position: relative;
+}
+
+#dropmenu {position: absolute;right: 20vh;text-align: center; background-color: transparent;}
+#dropmenu a li{
+color: rgb(255, 255, 255);
+padding: 5px 0;
+margin: 5px 0;
+background-color:#1a5ab4;
+border-radius: 5px;
+width:15vw;
+}
+nav{display: flex; justify-content: space-around; padding-top: 10px; background-color:  #D1E3FF;}
+.logo{font-size: 2em; color: #0255CC;}
+.dropdownmenu button::before{content:"\f0c9" ;}
+.dropdownmenu button:active::before{content: "\f00d";}
+.logo{cursor: pointer;}
+
+/* MAIN */
+main{background-color: #D1E3FF;}
+.rtxt{padding-top:20vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.rtxt h2{color: #0255CC;font-size: 2em; text-align: left;  max-width:60%;  }
+.rtxt p{padding-top: 5vh;
+        max-width:60%;     
+        /* margin: 0 auto;       */
+        line-height:1.2;    
+        font-size:1.4em;
+        align-items: center;
+    }
+    .rtxt button{
+        height: 4vh;
+        background-color: rgb(255, 157, 0);
+        color:white;
+        border: none;
+        width: 30vw;
+        margin: 10px 0;
+        border-radius: 5px;
+        /* font-size: 1.2em; */
+        transition: .3s ease;
+        font-size: clamp(1em, 1vw, 1.2em);
+    }
+    .rtxt button:hover{
+        background-color: rgb(229, 107, 0);
+        transform: scale(1.1);
+    }
+    .rimg{
+        margin-top:10vh;
+        display: flex;
+        justify-content: center;
+        
+    }
+    .sectiontop{
+        padding-top: 20px;
+         text-align: center; 
+         display: flex; 
+         flex-direction: column; 
+         align-items: center;
+         justify-content: center;
+         
+        }
+    .card{
+        display: flex;
+        flex-direction: column;
+        justify-content:space-around;
+        padding: 20px 0; 
+        border: 1px solid rgba(0, 0, 0, 0.421);
+        width: 40vw;
+        margin: 20px 0;
+        transition: .3s ease;
+        
+    }
+    .card:hover{
+        color: rgb(255, 255, 255);
+        background-color: orange;
+        transform: scale(1.1);
+    }
+    .sabout{
+        padding-top: 50px;
+    }
+    .abouttxt{
+        text-align: center;
+        max-width: 500px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+        
+    }
+    .abouttxt h2{
+        padding: 10px 0;
+        text-align: center;
+        font-size: 2em;
+    }
+    .abouttxt p{
+        padding: 10px 0;
+        font-size: 1.3em;
+        line-height: 1.2;
+    
+    }
+    .aboutimg img{
+        max-width:70%;
+        object-fit: cover;
+        margin: auto;
+        display: flex;
+        justify-content: center;
+    }
+    .abouttxt button{
+        margin: 20px 0;
+        padding: 10px 0;
+        background-color: #0255CC;
+        color: white;
+        border-radius: 5px;
+        height: 5vh;
+        border: none;
+        width: clamp(30vw,2vw,50vw);
+        transition: .3s ease;
+        cursor: pointer;
+    }
+    .abouttxt button:hover{
+        border: 1px solid blue;
+        background-color: white;
+        color: blue;
+    }
+
+
+
+
+
+
+.navbar{display: none;}
+
+
+@media only screen and (min-width: 768px){
+    
+    .dropdownmenu{display: none;}
+    .rtxt button{
+        width:clamp(30vw,2vw,50vw);
+    }
+    
+    .navbar{
+        display: flex;
+        
+    }
+    .navbar ul{
+        display: flex;
+        flex-direction: row;
+        
+        
+    }
+    .navbar ul li{
+        padding: 0 20px;
+        cursor: pointer;
+        transition: .3s ease;
+    }
+    .navbar ul li:hover{
+        color: #0255CC;
+    }
+    main{display: flex;
+    flex-direction: row;}
+    .rtxt{max-width: 100%;
+        align-items:center;
+        text-align: left;
+        justify-content: center;
+    }
+    .rtxt h2{font-size: 3em;}
+    .rimg {max-width: 100%;
+    }
+    .rtxt button{
+        width: 10vw; 
+    }
+    .sectiontop{
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+    .card{width:20%;
+        height: 20vh;
+    margin: 0 20px;}
+    /* .sabout{flex-direction: row; height: 100vh;}
+    .abouttxt{
+        
+        float: left; 
+        margin-left: 200px;
+    text-align: left;
+    align-items: start;
+}
+.abouttxt button{
+    width: 20vw;
+}
+.aboutimg{float: left;} */
+.abbout{display: flex;
+flex-direction: row;}
+}
