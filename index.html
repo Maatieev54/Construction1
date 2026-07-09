@@ -1,96 +1,290 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="reset.css">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="APEX BUILD — construction, renovation and maintenance done right. Building trust one project at a time." />
+  <title>APEX BUILD — Construction &amp; Renovation</title>
 
+  <link rel="shortcut icon"
+    href="https://cdn-icons-png.flaticon.com/128/2652/2652218.png" type="image/png" />
+  <link rel="stylesheet" href="reset.css" />
+  <link rel="stylesheet" href="style.css" />
 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
+
 <body>
-   <header>
-    <div class="contact">
-        <div class="phone">
-            <a class="fa-solid fa-phone toplogo"></a>
-        <a href="tel:+4733378901">Call:+4733378901</a>
-        </div>
-        <div class="mail">
-            <a class="fa-solid fa-envelope toplogo"></a>
-            <a href="mailto:someonesample@gmail.com">Email:test@gmail.com</a>
-        </div>
+  <!-- ===== TOP BAR ===== -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-contact">
+        <a href="tel:+4733378901"><i class="fa-solid fa-phone"></i> +47 333 789 01</a>
+        <a href="mailto:hello@apexbuild.com"><i class="fa-solid fa-envelope"></i> hello@apexbuild.com</a>
+      </div>
+      <div class="topbar-social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
     </div>
-    <nav>
-        <div class="logo">
-            <h2>Construction</h2>
-        </div>
-        <!-- MOBil -->
-        <div class="dropdownmenu">
-            <button onclick="dropmenu.hidden^=1"></button>
-            <ul id="dropmenu" hidden>
-                <a href=""><li>Home</li></a>
-                <a href=""><li>About</li></a>
-                <a href=""><li>Services</li></a>
-                <a href=""><li>Contact Us</li></a>
-            </ul>
-        </div>
-        <!-- PK -->
-         <div class="navbar">
-            <ul>
-              <li>Home</li>
-              <li>About</li>
-               <li>Services</li>
-               <li>Contact Us</li>
-            </ul>
-         </div>
-         <!-- PK F -->
+  </div>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header id="home">
+    <nav class="nav" id="nav">
+      <div class="container nav-inner">
+        <a href="#home" class="logo">
+          <span class="logo-mark"><i class="fa-solid fa-helmet-safety"></i></span>
+          <span class="logo-text">APEX<b>BUILD</b></span>
+        </a>
+
+        <button id="menuToggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="menu" id="menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact" class="nav-cta">Get a quote</a></li>
+        </ul>
+      </div>
     </nav>
-   </header>
-   <main>
-    <div class="rtxt">
-        <h2>Repair and Maintenance Services</h2>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui harum voluptatem adipisci. Quos molestiae saepe dicta nobis pariatur, tempora iusto, ad possimus soluta hic praesentium mollitia consequatur beatae, aspernatur culpa.</p>
-        <button>Contact Us</button>
-    </div>
-    <div class="rimg">
-        <img src="https://insaat-neon.vercel.app/images/slider-img.png" alt="">
-    </div>
-   </main>
-   <section class="sectiontop">
-    <div class="card">
-        <div class="cardimg">
-            <i class="fa-solid fa-screwdriver-wrench"></i>
+
+    <!-- ===== HERO ===== -->
+    <div class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow reveal">Building since 2007</p>
+        <h1 class="reveal">We build spaces<br />that stand the test of time.</h1>
+        <p class="hero-lead reveal">
+          From ground-up construction to renovation and maintenance — APEX BUILD
+          delivers on budget, on schedule and to the highest standard.
+        </p>
+        <div class="hero-btns reveal">
+          <a href="#contact" class="btn btn-primary">Start your project</a>
+          <a href="#projects" class="btn btn-ghost">View our work</a>
         </div>
-        <div class="cardtxt"><h4>Repair</h4></div>
+      </div>
+      <a href="#services" class="scroll-cue" aria-label="Scroll down"><i class="fa-solid fa-chevron-down"></i></a>
     </div>
-    <div class="card">
-        <div class="cardimg">
-            <i class="fa-solid fa-brush"></i>
+  </header>
+
+  <main>
+    <!-- ===== SERVICES ===== -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What we do</p>
+          <h2>Services built to last</h2>
+          <p class="section-sub">Full-service construction from the first sketch to the final handover.</p>
         </div>
-        <div class="cardtxt"><h4>Improve</h4></div>
-    </div>
-    <div class="card">
-        <div class="cardimg">
-            <i class="fa-solid fa-screwdriver-wrench"></i>
+
+        <div class="grid-3">
+          <article class="service reveal">
+            <span class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></span>
+            <h3>Repair &amp; Renovation</h3>
+            <p>Breathe new life into existing structures with expert repairs and full renovations that add lasting value.</p>
+            <a class="link-arrow" href="#contact">Get started <span>→</span></a>
+          </article>
+
+          <article class="service reveal">
+            <span class="service-icon"><i class="fa-solid fa-building"></i></span>
+            <h3>New Construction</h3>
+            <p>Ground-up builds for homes and commercial spaces, engineered for safety, efficiency and longevity.</p>
+            <a class="link-arrow" href="#contact">Get started <span>→</span></a>
+          </article>
+
+          <article class="service reveal">
+            <span class="service-icon"><i class="fa-solid fa-trowel-bricks"></i></span>
+            <h3>Maintenance</h3>
+            <p>Keep your property in top shape with scheduled maintenance and rapid, reliable on-call support.</p>
+            <a class="link-arrow" href="#contact">Get started <span>→</span></a>
+          </article>
         </div>
-        <div class="cardtxt"><h4>Maintain</h4></div>
+      </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat reveal"><b data-count="18">0</b><span>+</span><p>Years of experience</p></div>
+        <div class="stat reveal"><b data-count="540">0</b><span>+</span><p>Projects completed</p></div>
+        <div class="stat reveal"><b data-count="120">0</b><span>+</span><p>Skilled workers</p></div>
+        <div class="stat reveal"><b data-count="32">0</b><span></span><p>Industry awards</p></div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section about">
+      <div class="container split">
+        <div class="split-media reveal">
+          <img src="https://images.unsplash.com/photo-1563166423-482a8c14b2d6?q=80&w=1000&auto=format&fit=crop"
+            alt="APEX BUILD crew on site" loading="lazy" />
+          <div class="exp-badge"><b>18</b><span>Years<br />of trust</span></div>
+        </div>
+        <div class="split-text reveal">
+          <p class="eyebrow">About APEX BUILD</p>
+          <h2>A partner you can build on</h2>
+          <p>We're a team of engineers, craftsmen and project managers who treat every build like our own. Clear communication, honest pricing and quality that speaks for itself.</p>
+          <ul class="check-list">
+            <li><i class="fa-solid fa-check"></i> Licensed &amp; fully insured team</li>
+            <li><i class="fa-solid fa-check"></i> Transparent, fixed-price quotes</li>
+            <li><i class="fa-solid fa-check"></i> On-time delivery, guaranteed</li>
+            <li><i class="fa-solid fa-check"></i> 5-year workmanship warranty</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Work with us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Our work</p>
+          <h2>Recent projects</h2>
+          <p class="section-sub">A snapshot of what we've delivered for clients across the region.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="proj reveal">
+            <img src="https://images.unsplash.com/photo-1599707254554-027aeb4deacd?q=80&w=800&auto=format&fit=crop" alt="Tower crane build" loading="lazy" />
+            <figcaption><span class="proj-cat">Commercial</span><h4>Skyline Office Tower</h4></figcaption>
+          </figure>
+          <figure class="proj reveal">
+            <img src="https://images.unsplash.com/photo-1527335988388-b40ee248d80c?q=80&w=800&auto=format&fit=crop" alt="Steel frame structure" loading="lazy" />
+            <figcaption><span class="proj-cat">Structural</span><h4>Harbor Steel Frame</h4></figcaption>
+          </figure>
+          <figure class="proj reveal">
+            <img src="https://images.unsplash.com/photo-1488972685288-c3fd157d7c7a?q=80&w=800&auto=format&fit=crop" alt="Modern facade" loading="lazy" />
+            <figcaption><span class="proj-cat">Residential</span><h4>The Grand Residences</h4></figcaption>
+          </figure>
+          <figure class="proj reveal">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=800&auto=format&fit=crop" alt="White concrete building" loading="lazy" />
+            <figcaption><span class="proj-cat">Commercial</span><h4>Civic Center Renewal</h4></figcaption>
+          </figure>
+          <figure class="proj reveal">
+            <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?q=80&w=800&auto=format&fit=crop" alt="Concrete facade" loading="lazy" />
+            <figcaption><span class="proj-cat">Renovation</span><h4>Old Mill Loft Conversion</h4></figcaption>
+          </figure>
+          <figure class="proj reveal">
+            <img src="https://images.unsplash.com/photo-1602757115429-b4190ae087be?q=80&w=800&auto=format&fit=crop" alt="Mixed-use building" loading="lazy" />
+            <figcaption><span class="proj-cat">Mixed-use</span><h4>Parkside Development</h4></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta">
+      <div class="cta-overlay"></div>
+      <div class="container cta-inner reveal">
+        <h2>Have a project in mind?</h2>
+        <p>Get a free, no-obligation quote within 48 hours. Let's build something great together.</p>
+        <a href="#contact" class="btn btn-primary">Request a free quote</a>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact">
+      <div class="container split">
+        <div class="split-text reveal">
+          <p class="eyebrow">Get in touch</p>
+          <h2>Let's talk about your build</h2>
+          <p>Tell us a little about your project and our team will get back to you within one business day.</p>
+          <ul class="contact-info">
+            <li><i class="fa-solid fa-location-dot"></i> 24 Builders Way, Oslo, Norway</li>
+            <li><i class="fa-solid fa-phone"></i> +47 333 789 01</li>
+            <li><i class="fa-solid fa-envelope"></i> hello@apexbuild.com</li>
+            <li><i class="fa-solid fa-clock"></i> Mon–Fri, 08:00 – 18:00</li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="contact-form reveal" novalidate>
+          <div class="field-row">
+            <input type="text" id="cName" placeholder="Your name" aria-label="Your name" required />
+            <input type="email" id="cEmail" placeholder="Your email" aria-label="Your email" required />
+          </div>
+          <input type="text" id="cSubject" placeholder="Project type (e.g. renovation)" aria-label="Project type" />
+          <textarea id="cMsg" placeholder="Tell us about your project" aria-label="Your message" required></textarea>
+          <button type="submit" class="btn btn-primary full">Send message <span>→</span></button>
+          <p class="form-msg" id="cFormMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container footer-top">
+      <div class="footer-col footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-mark"><i class="fa-solid fa-helmet-safety"></i></span>
+          <span class="logo-text">APEX<b>BUILD</b></span>
+        </a>
+        <p>Construction, renovation and maintenance you can trust — building lasting spaces since 2007.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Repair &amp; Renovation</a></li>
+          <li><a href="#services">New Construction</a></li>
+          <li><a href="#services">Maintenance</a></li>
+          <li><a href="#projects">Our Projects</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#projects">Portfolio</a></li>
+          <li><a href="#contact">Careers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Working hours</h4>
+        <ul class="hours">
+          <li>Mon – Fri <span>08:00 – 18:00</span></li>
+          <li>Saturday <span>09:00 – 14:00</span></li>
+          <li>Sunday <span>Closed</span></li>
+        </ul>
+      </div>
     </div>
-   </section>
-   <section class="sabout">
-    <div class="abbout">
-        <div class="abouttxt">
-        <h2>About Us</h2>
-        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomisedThere are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised</p>
-        <button>Read More</button>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="year"></span> APEX BUILD. All rights reserved.</p>
+        <p class="credit">Designed &amp; developed by Mətin Fətizadə.</p>
+      </div>
     </div>
-    <div class="aboutimg">
-        <img src="https://insaat-neon.vercel.app/images/about-img.jpg" alt="">
-    </div>
-    </div>
-    
-   </section>
-   <footer></footer>
+  </footer>
+
+  <a href="#home" class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+
+  <script src="app.js"></script>
 </body>
+
 </html>
